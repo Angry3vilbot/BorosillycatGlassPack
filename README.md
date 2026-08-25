@@ -1,1 +1,8 @@
 ![](./pack.png)
+
+# Screenshots
+## Tiered Borosillycat Glass
+<img width="1912" height="545" alt="Screenshot 2026-08-13 161804" src="https://github.com/user-attachments/assets/675beba5-a1a9-4f7c-8284-e88d3522687e" />
+
+## Coloured Borosillycat Glass (2.9 Beta 1 and Below only)
+<img width="1920" height="991" alt="image" src="https://github.com/user-attachments/assets/7d5afbcb-2d1b-4445-b6ce-a31a68ad8150" />
