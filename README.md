@@ -1,4 +1,4 @@
-![](./pack.png)
+<img alt="pack.png" src="https://github.com/Angry3vilbot/BorosillycatGlassPack/blob/346dd93145b3f93370549141fcf7dc4ae1780726/pack.png" />
 
 # Screenshots
 ## Tiered Borosillycat Glass
